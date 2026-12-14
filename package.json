@@ -55,7 +55,7 @@
     "release": "bumpp"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "bumpp": "12.3.0",
     "lefthook": "2.3.2",
     "oxfmt": "0.82.0",
